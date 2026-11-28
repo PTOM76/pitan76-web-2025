@@ -3173,6 +3173,32 @@
         }
     },
     {
+        "id": "wevocaleffect",
+        "name": "WeVocalEffect",
+        "description": "Web上で音声にエフェクトをかける音声加工ツール",
+        "version": "v0.0.1",
+        "category": "web",
+        "author": "PitaQ",
+        "url": "https://wevocaleffect.pitan76.net/",
+        "license": "MIT",
+        "createAt": "2026/11/28",
+        "updateAt": "2026/11/28",
+        "site": {
+            "website": "https://wevocaleffect.pitan76.net/",
+            "github": "https://github.com/PTOM76/wevocaleffect",
+            "wiki": "https://doku.wikichree.com/wevocal/effect:start"
+        },
+        "tag": [
+            "web",
+            "tools",
+            "webapp",
+            "wevocal"
+        ],
+        "custom": {
+            "images": ["https://www.pitan76.net/image/web/wevocaleffect.png"]
+        }
+    },
+    {
         "id": "wevocal-plugin-packages",
         "name": "WeVocal Plugin Packages",
         "description": "WeVocal/WAM/VSTプラグインをまとめてWeVocalシリーズ用に管理するためのリポジトリ",
@@ -3258,7 +3284,8 @@
         "createAt": "2026/10/01",
         "updateAt": "2026/10/05",
         "site": {
-            "github": "https://github.com/PTOM76/wevocal-vstbridge"
+            "github": "https://github.com/PTOM76/wevocal-vstbridge",
+            "npm": "https://www.npmjs.com/package/wevocal-vstbridge"
         },
         "tag": [
             "web",
